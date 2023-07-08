@@ -1,0 +1,2983 @@
+[
+  {
+    "kind": "books#volume",
+    "id": "_x0sDgAAQBAJ",
+    "etag": "nFRm/vHQ4OQ",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/_x0sDgAAQBAJ",
+    "volumeInfo": {
+      "title": "All Star Batman (2016-) #10",
+      "authors": ["Scott Snyder"],
+      "publisher": "DC Comics",
+      "publishedDate": "2017-05-10",
+      "description": "ÒThe First AllyÓ part one! When the Dark Knight is taken down by a new enemy whose attacks he cannot counter, he uncovers a plot spanning generationsÉwhose mastermind might be one of his closest allies! But who is the First Ally?",
+      "industryIdentifiers": [
+        {
+          "type": "OTHER",
+          "identifier": "PKEY:T1663200105001"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "pageCount": 30,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.1.1.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "44a7001bb86b9ff6_A",
+        "imageBubbleVersion": "44a7001bb86b9ff6_A"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=_x0sDgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=_x0sDgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=_x0sDgAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=41&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=_x0sDgAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/All_Star_Batman_2016_10.html?hl=&id=_x0sDgAAQBAJ",
+      "seriesInfo": {
+        "kind": "books#volume_series_info",
+        "bookDisplayNumber": "10",
+        "volumeSeries": [
+          {
+            "seriesId": "6Zs1GAAAABDdgM",
+            "seriesBookType": "ISSUE",
+            "orderNumber": 10
+          }
+        ]
+      }
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/All_Star_Batman_2016_10-sample-epub.acsm?id=_x0sDgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/All_Star_Batman_2016_10-sample-pdf.acsm?id=_x0sDgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=_x0sDgAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "ÒThe First AllyÓ part one! When the Dark Knight is taken down by a new enemy whose attacks he cannot counter, he uncovers a plot spanning generationsÉwhose mastermind might be one of his closest allies! But who is the First Ally?"
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "-XqPEAAAQBAJ",
+    "etag": "gLBzTNPHfaY",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/-XqPEAAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman: Ghosts",
+      "authors": ["Sam Kieth"],
+      "publisher": "National Geographic Books",
+      "publishedDate": "2018-05-22",
+      "description": "Batman has always been Gotham's protector, watching over the city he has sworn to keep safe. But what happens when Batman has to face a foe he can't see? Find out in Batman: Ghosts, a classic graphic novel masterwork written and drawn by Sam Kieth (The Maxx, The Sandman). Homeless men and women are turning up dead all over Gotham City. The only clue the killer has left behind is a yellow powder: sulfur. Batman soon encounters the murderer and is shocked to find that it truly seems to be a monster--a shapeless creature, almost like...a ghost. Soon the man who stalks Gotham's streets by night finds himself being stalked. Batman is haunted by the ghost, who knows things about Bruce Wayne's past that no one (besides his trusted butler, Alfred) could possibly know. Who is this mysterious murderer, and what can Batman do to stop this intangible apparition with a penchant for killing? Collects Batman Confidential #40-43 and Batman/Lobo: Deadly Serious #1-2.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781401278632"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1401278639"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=-XqPEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=-XqPEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=-XqPEAAAQBAJ&dq=batman&hl=&cd=42&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=-XqPEAAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Ghosts.html?hl=&id=-XqPEAAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=-XqPEAAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "But what happens when Batman has to face a foe he can&#39;t see? Find out in Batman: Ghosts, a classic graphic novel masterwork written and drawn by Sam Kieth (The Maxx, The Sandman)."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "G9WxjgEACAAJ",
+    "etag": "dJe1EYKd0mg",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/G9WxjgEACAAJ",
+    "volumeInfo": {
+      "title": "Batman Shadow of the Bat Vol 1",
+      "authors": ["Alan Grant"],
+      "publishedDate": "2016",
+      "description": "\"Originally published in single magazine form as BATMAN: SHADOW OF THE BAT 1-12.\"",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_10",
+          "identifier": "1401263194"
+        },
+        {
+          "type": "ISBN_13",
+          "identifier": "9781401263195"
+        }
+      ],
+      "readingModes": {
+        "text": false,
+        "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": ["Comic books, strips, etc"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=G9WxjgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=G9WxjgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=G9WxjgEACAAJ&dq=batman&hl=&cd=43&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=G9WxjgEACAAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Shadow_of_the_Bat_Vol_1.html?hl=&id=G9WxjgEACAAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=G9WxjgEACAAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "&quot;Originally published in single magazine form as BATMAN: SHADOW OF THE BAT 1-12.&quot;"
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "ktaQEAAAQBAJ",
+    "etag": "9234JsNOj3Y",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/ktaQEAAAQBAJ",
+    "volumeInfo": {
+      "title": "The Batman Who Laughs",
+      "authors": ["Scott Snyder"],
+      "publisher": "National Geographic Books",
+      "publishedDate": "2021-04-06",
+      "description": "A New York Times bestselling graphic novel! \"A Batman who laughs is a Batman who always wins.\" He unleashed the Dark Multiverse in the epic series Dark Nights: Metal. Now superstar writer Scott Snyder reunites with acclaimed artist Jock (Batman: Black Mirror) to set that evil alternate reality's deadliest denizen loose in Gotham City--and the original Dark Knight will never be the same! Half Batman. Half Joker. Combining everything that makes the Caped Crusader a hero and the Clown Prince a killer, the Batman Who Laughs is the Dark Multiverse's deadliest criminal mastermind. Now he's come to Gotham to turn Bruce Wayne's home into an incubator for evil. And he hasn't come alone. Emerging from another of the Dark Multiverse's myriad realities comes the Grim Knight. This vicious vigilante will use any weapon at his disposal to ensure those he has marked for death stay down. A war like no other--a war of the Batmen--has begun. As Batman's closest friends, deadliest enemies, and doppelgängers from across the Multiverse get caught in the crossfire, only one question remains: Who will have the last laugh? Discover the answer in The Batman Who Laughs--a terrifying reimagining of one of comics' greatest heroes--and villains--from the premier Batman writer of our time! Collects the full seven-issue miniseries and the one-shot special issue The Batman Who Laughs: The Grim Knight.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781779504463"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1779504462"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "averageRating": 3.5,
+      "ratingsCount": 3,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=ktaQEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=ktaQEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=ktaQEAAAQBAJ&dq=batman&hl=&cd=44&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=ktaQEAAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Batman_Who_Laughs.html?hl=&id=ktaQEAAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=ktaQEAAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "A New York Times bestselling graphic novel! &quot;A Batman who laughs is a Batman who always wins.&quot; He unleashed the Dark Multiverse in the epic series Dark Nights: Metal."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "_YBRcINt5hAC",
+    "etag": "Vo6DwmOoT5U",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/_YBRcINt5hAC",
+    "volumeInfo": {
+      "title": "Batman",
+      "subtitle": "No Man's Land",
+      "authors": ["Greg Rucka"],
+      "publisher": "Simon and Schuster",
+      "publishedDate": "2001-03",
+      "description": "With Slavoj Zizek, Alain Badiou is one of the best-known philosophers alive today.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9780671774554"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "0671774557"
+        }
+      ],
+      "readingModes": {
+        "text": false,
+        "image": false
+      },
+      "pageCount": 486,
+      "printType": "BOOK",
+      "categories": ["Fiction"],
+      "averageRating": 5,
+      "ratingsCount": 3,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.3.1.0.preview.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=_YBRcINt5hAC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=_YBRcINt5hAC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=_YBRcINt5hAC&printsec=frontcover&dq=batman&hl=&cd=45&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=_YBRcINt5hAC&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman.html?hl=&id=_YBRcINt5hAC"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED_FOR_ACCESSIBILITY",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=_YBRcINt5hAC&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "With Slavoj Zizek, Alain Badiou is one of the best-known philosophers alive today."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "kVOQAwAAQBAJ",
+    "etag": "jkzls8yzc2c",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/kVOQAwAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman (2011- ) #1",
+      "authors": ["Scott Snyder"],
+      "publisher": "DC",
+      "description": "Be here for the start of a new era for The Dark Knight from writer Scott Snyder (AMERICAN VAMPIRE, BATMAN: GATES OF GOTHAM) and artist Greg Capullo! A series of brutal killings hints at an ancient conspiracy, and Batman learns that Gotham City is deadlier than he ever knew.",
+      "industryIdentifiers": [
+        {
+          "type": "OTHER",
+          "identifier": "PKEY:T1055500015001"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "0.2.3.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "ccdb303e16dd7a2c_A",
+        "imageBubbleVersion": "ccdb303e16dd7a2c_A"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=kVOQAwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=kVOQAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=kVOQAwAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=46&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=kVOQAwAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_2011_1.html?hl=&id=kVOQAwAAQBAJ",
+      "seriesInfo": {
+        "kind": "books#volume_series_info",
+        "bookDisplayNumber": "1",
+        "volumeSeries": [
+          {
+            "seriesId": "W8XXFwAAABCN0M",
+            "seriesBookType": "ISSUE",
+            "orderNumber": 2
+          }
+        ]
+      }
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_2011_1-sample-epub.acsm?id=kVOQAwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_2011_1-sample-pdf.acsm?id=kVOQAwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=kVOQAwAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Be here for the start of a new era for The Dark Knight from writer Scott Snyder (AMERICAN VAMPIRE, BATMAN: GATES OF GOTHAM) and artist Greg Capullo!"
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "p-cWBwAAQBAJ",
+    "etag": "uP8oFI+iwFE",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/p-cWBwAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman: Arkham Knight (2015-) #7",
+      "authors": ["Pete Tomasi"],
+      "publisher": "DC",
+      "description": "As the Arkham Knight sends a \"message\" to a couple of ex-Joker thugs, Bruce Wayne makes his first public appearance after the Arkham City incident, rallying the citizens of Gotham behind his mission to rebuild the city!",
+      "industryIdentifiers": [
+        {
+          "type": "OTHER",
+          "identifier": "PKEY:T1414900075001"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.2.2.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "07fcd50b80a958d5_A",
+        "imageBubbleVersion": "07fcd50b80a958d5_A"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=p-cWBwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=p-cWBwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=p-cWBwAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=47&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=p-cWBwAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Arkham_Knight_2015_7.html?hl=&id=p-cWBwAAQBAJ",
+      "seriesInfo": {
+        "kind": "books#volume_series_info",
+        "bookDisplayNumber": "7",
+        "volumeSeries": [
+          {
+            "seriesId": "vcbXFwAAABBr0M",
+            "seriesBookType": "ISSUE",
+            "orderNumber": 13
+          }
+        ]
+      }
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Arkham_Knight_2015_7-sample-epub.acsm?id=p-cWBwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Arkham_Knight_2015_7-sample-pdf.acsm?id=p-cWBwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=p-cWBwAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "As the Arkham Knight sends a &quot;message&quot; to a couple of ex-Joker thugs, Bruce Wayne makes his first public appearance after the Arkham City incident, rallying the citizens of Gotham behind his mission to rebuild the city!"
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "8jgvmwEACAAJ",
+    "etag": "81mcOsAS6QY",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/8jgvmwEACAAJ",
+    "volumeInfo": {
+      "title": "Batman Unwrapped",
+      "authors": ["Andy Kubert", "Grant Morrison"],
+      "publishedDate": "2014",
+      "description": "A collection of Andy Kubert's Batman comics in their original pencils.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_10",
+          "identifier": "1401242421"
+        },
+        {
+          "type": "ISBN_13",
+          "identifier": "9781401242428"
+        }
+      ],
+      "readingModes": {
+        "text": false,
+        "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": ["Batman (Fictitious character)"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=8jgvmwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=8jgvmwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=8jgvmwEACAAJ&dq=batman&hl=&cd=48&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=8jgvmwEACAAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Unwrapped.html?hl=&id=8jgvmwEACAAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=8jgvmwEACAAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "A collection of Andy Kubert&#39;s Batman comics in their original pencils."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "uiwOEAAAQBAJ",
+    "etag": "hRnJlqSNIzg",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/uiwOEAAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman: Whatever Happened to the Caped Crusader? Deluxe (2020 Edition)",
+      "authors": ["Neil Gaiman"],
+      "publisher": "DC Comics",
+      "publishedDate": "2020-12-22",
+      "description": "New York Times bestselling author Neil Gaiman joins a murderer’s row of superstar artists to lend his unique touch to the Batman mythos! Spotlighting the story “Whatever Happened to the Caped Crusader?” from Batman #686 and Detective Comics #853, in which Gaiman joins artist Andy Kubert and inker Scott Williams for a story that shines a new light on the Dark Knight, this title also collects stories from Secret Origins #36, Secret Origins Special #1 and Batman Black and White #2.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781779511935"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1779511930"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "pageCount": 107,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.2.2.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "c23380c2248eb701_A",
+        "imageBubbleVersion": "c23380c2248eb701_A"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=uiwOEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=uiwOEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=uiwOEAAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=49&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=uiwOEAAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Whatever_Happened_to_the_Caped_Cr.html?hl=&id=uiwOEAAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Whatever_Happened_to_the_Caped_Cr-sample-epub.acsm?id=uiwOEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Whatever_Happened_to_the_Caped_Cr-sample-pdf.acsm?id=uiwOEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=uiwOEAAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Spotlighting the story “Whatever Happened to the Caped Crusader?” from Batman #686 and Detective Comics #853, in which Gaiman joins artist Andy Kubert and inker Scott Williams for a story that shines a new light on the Dark Knight, this ..."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "yXePEAAAQBAJ",
+    "etag": "rUxESsZrUgc",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/yXePEAAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman: The Black Mirror",
+      "authors": ["Scott Snyder"],
+      "publisher": "National Geographic Books",
+      "publishedDate": "2013-03-05",
+      "description": "A NEW YORK TIMES #1 Bestseller For years, Batman and Commissioner Gordon have stared into the unyielding black abyss that is Gotham City. Time after time, they’ve saved their beloved city from itself, not allowing it to be swallowed by a pit of violence and corruption. But even after a crime-fighting lifetime of confronting what they thought was the worst humanity had to offer, an even darker and more dangerous evil pushes Batman and Gordon to their limits. As the conflict comes closer to its resolution, they find that the truth behind this murderous crime spree isn’t just careening toward their doorstep—it has in fact emerged from it. Can two of Gotham’s proudest protectors bring justice to this malevolent threat in Commissioner Gordon’s most personal battle to date? Eisner Award-winning writer Scott Snyder launches into comics superstardom with his #1 New York Times best-selling debut work on the Dark Knight. This volume collects Detective Comics #871-881.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781401232078"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1401232078"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "averageRating": 4,
+      "ratingsCount": 17,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=yXePEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=yXePEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=yXePEAAAQBAJ&dq=batman&hl=&cd=50&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=yXePEAAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_The_Black_Mirror.html?hl=&id=yXePEAAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=yXePEAAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Eisner Award-winning writer Scott Snyder launches into comics superstardom with his #1 New York Times best-selling debut work on the Dark Knight. This volume collects Detective Comics #871-881."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "3XyPEAAAQBAJ",
+    "etag": "XLpTQQbDF6c",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/3XyPEAAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman: Universe",
+      "authors": ["Brian Michael Bendis"],
+      "publisher": "National Geographic Books",
+      "publishedDate": "2020-03-24",
+      "description": "In this all-new original story written by Brian Michael Bendis, Batman is pushed to his limit as he sets off in search of an item with the potential to destroy the universe as we know it! Batman isn't the only one looking for this item though. It's a race to the finish line with the fate of the universe hanging in the balance! The Riddler has stolen a priceless jeweled egg, and Batman is on his trail, chasing him from Gotham to Gorilla City and points beyond. But when Batman catches up with the crook, he realizes something is wrong with his old foe. The egg is possessed of some strange power that is scrambling Riddler's brain. The clue to what this is may lie in who hired Riddler to steal the egg: Vandal Savage. What does the immortal mastermind want with it? Batman's quest is like a tour of the DC Universe, spanning space and even time. Guest stars include Green Lantern, Green Arrow, Deathstroke, Jonah Hex and more! Brian Michael Bendis (Action Comics, Young Justice, Pearl) and Nick Derington (Doom Patrol) weave a tale that leads the Dark Knight on a wild-goose chase across the DC Universe, tracking down a mysterious artifact that contains the literal key to humanity's survival! This collects Batman: Universe #1-6.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781401294847"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1401294847"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "averageRating": 3,
+      "ratingsCount": 1,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=3XyPEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=3XyPEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=3XyPEAAAQBAJ&dq=batman&hl=&cd=51&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=3XyPEAAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Universe.html?hl=&id=3XyPEAAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=3XyPEAAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "The clue to what this is may lie in who hired Riddler to steal the egg: Vandal Savage. What does the immortal mastermind want with it? Batman&#39;s quest is like a tour of the DC Universe, spanning space and even time."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "LajMAwAAQBAJ",
+    "etag": "NKoAxNWi9wA",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/LajMAwAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman (1940-2011) #512",
+      "authors": ["Doug Moench"],
+      "publisher": "DC",
+      "description": "Prodigal part 1! Bruce Wayne has once again relinquished the role of the Dark Knight. Now a new Batman must show he is up to the task as his first adventure pits him against Killer Croc, who is again on the loose and plotting revenge against a Batman he's never met! Continued in BATMAN: SHADOW OF THE BAT #32.",
+      "industryIdentifiers": [
+        {
+          "type": "OTHER",
+          "identifier": "PKEY:T0037605125001"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.1.1.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "db09c3058101f9d5_A",
+        "imageBubbleVersion": "db09c3058101f9d5_A"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=LajMAwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=LajMAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=LajMAwAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=52&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=LajMAwAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_1940_2011_512.html?hl=&id=LajMAwAAQBAJ",
+      "seriesInfo": {
+        "kind": "books#volume_series_info",
+        "bookDisplayNumber": "512",
+        "volumeSeries": [
+          {
+            "seriesId": "98XXFwAAABAh0M",
+            "seriesBookType": "ISSUE",
+            "orderNumber": 342
+          }
+        ]
+      }
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_1940_2011_512-sample-epub.acsm?id=LajMAwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_1940_2011_512-sample-pdf.acsm?id=LajMAwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=LajMAwAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Prodigal part 1!"
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "lOSAEAAAQBAJ",
+    "etag": "ws0bL83DhQk",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/lOSAEAAAQBAJ",
+    "volumeInfo": {
+      "title": "I Am Batman Vol. 1",
+      "authors": ["John Ridley"],
+      "publisher": "DC Comics",
+      "publishedDate": "2022-08-23",
+      "description": "In the throes of Future State, the streets of Gotham City cry for justice and Jace Fox answers the call! With a new and improved Batsuit, Jace hits the streets to inspire and protect as he seeks out the voice of misinformation and violence-the anarchistic Anti-Oracle! Can the new Dark Knight counterbalance a plan to foment armed rebellion in the citizens of Gotham?! Can one man inspire a city?! Collecting I Am Batman #0-5! “Exciting, brutal, and unnerving.” - AIPT “A fantastic reframing of a protector of Gotham City, one that comes not from the ivory tower but rather the corners of the city that people would rather forget.” - ComicBook.com",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781779519085"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1779519087"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "pageCount": 176,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.1.1.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "8367e2025367f74e_A",
+        "imageBubbleVersion": "8367e2025367f74e_A"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=lOSAEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=lOSAEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=lOSAEAAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=53&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=lOSAEAAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/I_Am_Batman_Vol_1.html?hl=&id=lOSAEAAAQBAJ",
+      "seriesInfo": {
+        "kind": "books#volume_series_info",
+        "bookDisplayNumber": "1",
+        "volumeSeries": [
+          {
+            "seriesId": "Q0svGwAAABBtUM",
+            "seriesBookType": "COLLECTED_EDITION",
+            "orderNumber": 1,
+            "issue": [
+              {
+                "issueDisplayNumber": "0"
+              },
+              {
+                "issueDisplayNumber": "1"
+              },
+              {
+                "issueDisplayNumber": "2"
+              },
+              {
+                "issueDisplayNumber": "3"
+              },
+              {
+                "issueDisplayNumber": "4"
+              },
+              {
+                "issueDisplayNumber": "5"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/I_Am_Batman_Vol_1-sample-epub.acsm?id=lOSAEAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/I_Am_Batman_Vol_1-sample-pdf.acsm?id=lOSAEAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=lOSAEAAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "In the throes of Future State, the streets of Gotham City cry for justice and Jace Fox answers the call!"
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "93zpDwAAQBAJ",
+    "etag": "oyPxn3CvEaE",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/93zpDwAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman and the Missing Punch Line",
+      "authors": ["Michael Anthony Steele"],
+      "publisher": "Stone Arch Books",
+      "publishedDate": "2020",
+      "description": "Batman and his crime-fighting cousin, Batwoman, discover that the Joker toxin is being used, causing odd behavior in Gotham City.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781496599629"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1496599624"
+        }
+      ],
+      "readingModes": {
+        "text": false,
+        "image": true
+      },
+      "pageCount": 73,
+      "printType": "BOOK",
+      "categories": ["Juvenile Fiction"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "0.1.2.0.preview.1",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=93zpDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=93zpDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=93zpDwAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=54&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=93zpDwAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_and_the_Missing_Punch_Line.html?hl=&id=93zpDwAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_and_the_Missing_Punch_Line-sample-pdf.acsm?id=93zpDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=93zpDwAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Batman and his crime-fighting cousin, Batwoman, discover that the Joker toxin is being used, causing odd behavior in Gotham City."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "YwfUBQAAQBAJ",
+    "etag": "Mr1LOKGNCJw",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/YwfUBQAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman Beyond: Hush Beyond",
+      "authors": ["Adam Beechen"],
+      "publisher": "DC",
+      "publishedDate": "2013-03-12",
+      "description": "A new graphic novel inspired by the fan-favorite animated TV series Batman Beyond! Terry McGinnis--the Batman of the future--and an elderly Bruce Wayne--the original Batman--are the sworn protectors of Neo-Gotham. But when someone targets The Dark Knight's old foes, the new Batman must begin a case that reaches back into Bruce Wayne's past and puts Terry's future directly in danger.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781401244729"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1401244726"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "averageRating": 3,
+      "ratingsCount": 1,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.1.1.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "65e5cd2e79f81452",
+        "imageBubbleVersion": "65e5cd2e79f81452"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=YwfUBQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=YwfUBQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=YwfUBQAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=55&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=YwfUBQAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Beyond_Hush_Beyond.html?hl=&id=YwfUBQAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Beyond_Hush_Beyond-sample-epub.acsm?id=YwfUBQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Beyond_Hush_Beyond-sample-pdf.acsm?id=YwfUBQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=YwfUBQAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "A new graphic novel inspired by the fan-favorite animated TV series Batman Beyond!"
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "xAGNDQAAQBAJ",
+    "etag": "QI1s+A93wa0",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/xAGNDQAAQBAJ",
+    "volumeInfo": {
+      "title": "All Star Batman (2016-) #7",
+      "authors": ["Scott Snyder"],
+      "publisher": "DC Comics",
+      "publishedDate": "2017-02-08",
+      "description": "\"Poison Promises\"! Step aside, gentlemen-Poison Ivy is about to steal the spotlight in Batman's continuing rogues gallery road trip. Scott Snyder teams up with mega-talent Tula Lotay to reimagine the Dark Knight's most seductive villain.",
+      "industryIdentifiers": [
+        {
+          "type": "OTHER",
+          "identifier": "PKEY:T1663200075001"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "pageCount": 30,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.2.2.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "dbf11d228a21e92a_A",
+        "imageBubbleVersion": "dbf11d228a21e92a_A"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=xAGNDQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=xAGNDQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=xAGNDQAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=56&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=xAGNDQAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/All_Star_Batman_2016_7.html?hl=&id=xAGNDQAAQBAJ",
+      "seriesInfo": {
+        "kind": "books#volume_series_info",
+        "bookDisplayNumber": "7",
+        "volumeSeries": [
+          {
+            "seriesId": "6Zs1GAAAABDdgM",
+            "seriesBookType": "ISSUE",
+            "orderNumber": 7
+          }
+        ]
+      }
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/All_Star_Batman_2016_7-sample-epub.acsm?id=xAGNDQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/All_Star_Batman_2016_7-sample-pdf.acsm?id=xAGNDQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=xAGNDQAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "&quot;Poison Promises&quot;! Step aside, gentlemen-Poison Ivy is about to steal the spotlight in Batman&#39;s continuing rogues gallery road trip. Scott Snyder teams up with mega-talent Tula Lotay to reimagine the Dark Knight&#39;s most seductive villain."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "AXuPEAAAQBAJ",
+    "etag": "2H3keIS4R24",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/AXuPEAAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman: White Knight",
+      "authors": ["Sean Murphy"],
+      "publisher": "National Geographic Books",
+      "publishedDate": "2018-10-09",
+      "description": "A Newsweek Best Graphic Novel of the Year The impossible has happened: The Joker has become a ... hero? Batman: White Knight follows the man now known as Jack Napier as he embarks on a quest to heal the city he once terrorized. After reconciling with his long-suffering partner, Harley Quinn, he sets in motion a carefully plotted campaign to discredit the one person whom he views as Gotham City's true enemy: Batman. His crusade exposes a decades-long history of corruption within the Gotham City Police Department and transforms Napier into a city councilman and civic hero. But when the sins of his past return to threaten everything that he has accomplished, the distinctions between savior and destroyer begin to break down for both The Joker and Batman alike--and with them any hope for Gotham's future. Writer and artist Sean Murphy delivers an extraordinary examination of comics' greatest antagonists in Batman: White Knight, exploring justice, corruption, activism and the darkest depths of mental illness. Collecting the acclaimed eight-issue miniseries, this stunning graphic novel also marks the debut of the DC Black Label imprint, which features classic DC characters in standalone stories written and illustrated by world-class authors and artists.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781401279592"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1401279597"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "averageRating": 4,
+      "ratingsCount": 5,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=AXuPEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=AXuPEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=AXuPEAAAQBAJ&dq=batman&hl=&cd=57&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=AXuPEAAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_White_Knight.html?hl=&id=AXuPEAAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=AXuPEAAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Collecting the acclaimed eight-issue miniseries, this stunning graphic novel also marks the debut of the DC Black Label imprint, which features classic DC characters in standalone stories written and illustrated by world-class authors and ..."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "GNmQEAAAQBAJ",
+    "etag": "gKMKAVmVb5Q",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/GNmQEAAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman: Fear State Saga",
+      "authors": ["James Tynion IV"],
+      "publisher": "National Geographic Books",
+      "publishedDate": "2022-04-26",
+      "description": "The Batman: Fear State Event is collected like never before! Gotham City is on the brink of martial law as Batman fights a two-front battle! The Scarecrow is unleashing a devasting attack on the city while the Magistrate have made their move to invade! Gotham City is on the brink of a violent evolutionary path and the danger level to Batman and his allies reaching a fever pitch! The Magistrate now have full support from the mayor to handle high-level law enforcement in Gotham and have branded the Dark Knight as Public Enemy #1. Batman must also contend with the return of the Scarecrow who pursues his own terrifying agenda as he takes this chaotic moment to launch his FEAR STATE. And that's just the start of the Dark Knights twisted tale in Batman: Fear State Saga collecting Batman #112-117; Batman Secret Files: The Gardener #1; Batman Secret Files: Peacekeeper #1; Batman Secret Files: Miracle Molly #1; Batman: Fear State: Alpha #1; Batman: Fear State: Omega #1!",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781779515247"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1779515243"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=GNmQEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=GNmQEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=GNmQEAAAQBAJ&dq=batman&hl=&cd=58&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=GNmQEAAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Fear_State_Saga.html?hl=&id=GNmQEAAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=GNmQEAAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "And that&#39;s just the start of the Dark Knights twisted tale in Batman: Fear State Saga collecting Batman #112-117; Batman Secret Files: The Gardener #1; Batman Secret Files: Peacekeeper #1; Batman Secret Files: Miracle Molly #1; Batman: Fear ..."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "5NeQEAAAQBAJ",
+    "etag": "tAJxz/uGvK4",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/5NeQEAAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman Vol. 3: Ghost Stories",
+      "authors": ["James Tynion IV"],
+      "publisher": "National Geographic Books",
+      "publishedDate": "2021-06-15",
+      "description": "A new day dawns in Gotham, and the horrors of \"The Joker War\" are just being realized. A bold new direction for Batman begins as Bruce Wayne's circumstances are forever changed. How did The Joker's rampage affect the citizens of the city? Bruce Wayne and the city he loves have changed dramatically following the events of \"The Joker War,\" but Batman and his mission are eternal. The mysterious vigilante known as Ghost-Maker has known Bruce since they were teenagers, and he's made his decision. It's time Gotham City had a new hero. Batman and Ghost-Maker go toe-to-toe to decide which of them will remain Gotham City's hero. Yet the city is changing faster than ever after \"The Joker War,\" and with this change comes increasing dangers. Also, in honor of Batman's first appearance in Detective Comics #27, this collection features the biggest names in comics as they chronicle the most epic Batman adventures Gotham City and the DC Universe have ever seen! Collects Batman #101-105, a story from Detective Comics #1027, and Batman Annual #5.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781779510631"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1779510632"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=5NeQEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=5NeQEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=5NeQEAAAQBAJ&dq=batman&hl=&cd=59&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=5NeQEAAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Vol_3_Ghost_Stories.html?hl=&id=5NeQEAAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=5NeQEAAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Also, in honor of Batman&#39;s first appearance in Detective Comics #27, this collection features the biggest names in comics as they chronicle the most epic Batman adventures Gotham City and the DC Universe have ever seen!"
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "xS_7DwAAQBAJ",
+    "etag": "kWOK/lbD4Ec",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/xS_7DwAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman: Gotham Knights (2000-) #8",
+      "authors": ["Devin Grayson", "Brian Azzarello"],
+      "publisher": "DC Comics",
+      "publishedDate": "2011-08-03",
+      "description": "Transference' part 1! Catwoman's nighttime encounter with Batman and a Catwoman impostor turns out to be one of the strangest nights of the Feline Fatale's life, with nothing being what it seems! Plus, a black-and-white backup story!",
+      "industryIdentifiers": [
+        {
+          "type": "OTHER",
+          "identifier": "PKEY:T0213300085001"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "pageCount": 30,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "1.1.1.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "cf512359459b2d32_A",
+        "imageBubbleVersion": "cf512359459b2d32_A"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=xS_7DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=xS_7DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=xS_7DwAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=60&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=xS_7DwAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Gotham_Knights_2000_8.html?hl=&id=xS_7DwAAQBAJ",
+      "seriesInfo": {
+        "kind": "books#volume_series_info",
+        "bookDisplayNumber": "8",
+        "volumeSeries": [
+          {
+            "seriesId": "hE9mGgAAABDjVM",
+            "seriesBookType": "ISSUE",
+            "orderNumber": 7
+          }
+        ]
+      }
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Gotham_Knights_2000_8-sample-epub.acsm?id=xS_7DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Gotham_Knights_2000_8-sample-pdf.acsm?id=xS_7DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=xS_7DwAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Transference&#39; part 1! Catwoman&#39;s nighttime encounter with Batman and a Catwoman impostor turns out to be one of the strangest nights of the Feline Fatale&#39;s life, with nothing being what it seems! Plus, a black-and-white backup story!"
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "aqnWAwAAQBAJ",
+    "etag": "gmj12l8gRLE",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/aqnWAwAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman (1940-2011) #17",
+      "authors": ["Henry Boltinoff", "Don Cameron", "Jack Farr"],
+      "publisher": "DC",
+      "description": "The Caped Crusader's history is explored in \"The Batman's Biographer\"! Plus, \"The Penguin Goes A-Hunting,\" \"Rogue's Pageant,\" and \"Adventure of the Vitamin Vandals\"!",
+      "industryIdentifiers": [
+        {
+          "type": "OTHER",
+          "identifier": "PKEY:T0037600175001"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.11.8.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "9272548b185fa927_A",
+        "imageBubbleVersion": "9272548b185fa927_A"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=aqnWAwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=aqnWAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=aqnWAwAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=61&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=aqnWAwAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_1940_2011_17.html?hl=&id=aqnWAwAAQBAJ",
+      "seriesInfo": {
+        "kind": "books#volume_series_info",
+        "bookDisplayNumber": "17",
+        "volumeSeries": [
+          {
+            "seriesId": "98XXFwAAABAh0M",
+            "seriesBookType": "ISSUE",
+            "orderNumber": 18
+          }
+        ]
+      }
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_1940_2011_17-sample-epub.acsm?id=aqnWAwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_1940_2011_17-sample-pdf.acsm?id=aqnWAwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=aqnWAwAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "The Caped Crusader&#39;s history is explored in &quot;The Batman&#39;s Biographer&quot;! Plus, &quot;The Penguin Goes A-Hunting,&quot; &quot;Rogue&#39;s Pageant,&quot; and &quot;Adventure of the Vitamin Vandals&quot;!"
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "13wqAAAAYAAJ",
+    "etag": "CQMOQx2lXks",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/13wqAAAAYAAJ",
+    "volumeInfo": {
+      "title": "Batman",
+      "subtitle": "The Dark Knight Strikes Again",
+      "authors": ["Frank Miller", "Lynn Varley", "Todd Klein"],
+      "publishedDate": "2002",
+      "description": "Graphic novel.",
+      "industryIdentifiers": [
+        {
+          "type": "OTHER",
+          "identifier": "UVA:X004972532"
+        }
+      ],
+      "readingModes": {
+        "text": false,
+        "image": false
+      },
+      "pageCount": 268,
+      "printType": "BOOK",
+      "categories": ["Batman (Comic strip)"],
+      "averageRating": 3.5,
+      "ratingsCount": 61,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "2.5.2.0.preview.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=13wqAAAAYAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=13wqAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=13wqAAAAYAAJ&q=batman&dq=batman&hl=&cd=62&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=13wqAAAAYAAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman.html?hl=&id=13wqAAAAYAAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=13wqAAAAYAAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Graphic novel."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "RTDuAAAAMAAJ",
+    "etag": "jpYtcHxHLE4",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/RTDuAAAAMAAJ",
+    "volumeInfo": {
+      "title": "Batman",
+      "subtitle": "The Dark Knight Returns",
+      "authors": ["Frank Miller", "Klaus Janson", "Lynn Varley"],
+      "publishedDate": "2002",
+      "description": "Batman comes out of retirement in a dark future.",
+      "industryIdentifiers": [
+        {
+          "type": "OTHER",
+          "identifier": "UOM:39015060128678"
+        }
+      ],
+      "readingModes": {
+        "text": false,
+        "image": false
+      },
+      "pageCount": 228,
+      "printType": "BOOK",
+      "categories": ["Basic reader"],
+      "averageRating": 4,
+      "ratingsCount": 2989,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "2.6.7.0.preview.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=RTDuAAAAMAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=RTDuAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=RTDuAAAAMAAJ&q=batman&dq=batman&hl=&cd=63&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=RTDuAAAAMAAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman.html?hl=&id=RTDuAAAAMAAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=RTDuAAAAMAAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Batman comes out of retirement in a dark future."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "ALanDwAAQBAJ",
+    "etag": "1Zy/66W1y5I",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/ALanDwAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman 5-Minute Stories (DC Batman)",
+      "authors": ["DC Comics"],
+      "publisher": "Random House Books for Young Readers",
+      "publishedDate": "2019-09-03",
+      "description": "This collection features ten Batman stories that can each be read aloud in five minutes. With a sturdy padded cover, this Batman 5-Minute Stories collection makes anytime the perfect time to serve up some justice alongside the Caped Crusader! Boys and girls ages 3 to 7 will love this collection of tales featuring Batman and the other DC super heroes in action. Each story can be read in five minutes or less, so it's perfect for bedtime-or anytime!",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9780593123522"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "0593123522"
+        }
+      ],
+      "readingModes": {
+        "text": false,
+        "image": false
+      },
+      "pageCount": 161,
+      "printType": "BOOK",
+      "categories": ["Juvenile Fiction"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "1.1.0.0.preview.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=ALanDwAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=ALanDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=ALanDwAAQBAJ&dq=batman&hl=&cd=64&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=ALanDwAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_5_Minute_Stories_DC_Batman.html?hl=&id=ALanDwAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": true
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=ALanDwAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "This collection features ten Batman stories that can each be read aloud in five minutes."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "BiIrYAAACAAJ",
+    "etag": "yzdgYC4GWAM",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/BiIrYAAACAAJ",
+    "volumeInfo": {
+      "title": "Batman",
+      "subtitle": "The return of Bruce Wayne",
+      "authors": ["Grant Morrison"],
+      "publishedDate": "2011",
+      "description": "After being blasted back in time, Batman awakens with no memory of who he is and embarks on a journey through time fighting evil.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_10",
+          "identifier": "1401233821"
+        },
+        {
+          "type": "ISBN_13",
+          "identifier": "9781401233822"
+        }
+      ],
+      "readingModes": {
+        "text": false,
+        "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": ["Batman (Comic strip)"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=BiIrYAAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=BiIrYAAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=BiIrYAAACAAJ&dq=batman&hl=&cd=65&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=BiIrYAAACAAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman.html?hl=&id=BiIrYAAACAAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=BiIrYAAACAAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "After being blasted back in time, Batman awakens with no memory of who he is and embarks on a journey through time fighting evil."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "kXePEAAAQBAJ",
+    "etag": "pj4d3l+vQt4",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/kXePEAAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman: The Man Who Laughs",
+      "authors": ["Ed Brubaker"],
+      "publisher": "National Geographic Books",
+      "publishedDate": "2009-02-03",
+      "description": "Witness Batman's first encounter with The Joker in this volume collecting the graphic novel Batman: The Man Who Laughs, by Ed Brubaker and Doug Mahnke! This collection also includes Detective Comics #784-786, a murder mystery tale guest-starring Green Lantern Alan Scott.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781401216269"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1401216269"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=kXePEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=kXePEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=kXePEAAAQBAJ&dq=batman&hl=&cd=66&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=kXePEAAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_The_Man_Who_Laughs.html?hl=&id=kXePEAAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=kXePEAAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Witness Batman&#39;s first encounter with The Joker in this volume collecting the graphic novel Batman: The Man Who Laughs, by Ed Brubaker and Doug Mahnke!"
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "Iz1LDgAAQBAJ",
+    "etag": "HbZMstRlm+o",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/Iz1LDgAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman: Ego and Other Tails Deluxe Edition",
+      "authors": ["Darwyn Cooke"],
+      "publisher": "DC Comics",
+      "publishedDate": "2017-04-04",
+      "description": "A collection of pulse-pounding stories of the Dark Knight, Catwoman and more of Gotham's finest. Featuring Darwyn Cooke's unique visions of Batman and Catwoman, now available as a Deluxe Edition hardcover!",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781401276959"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1401276954"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "pageCount": 256,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.1.1.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "afa2f3ceba80e3c1",
+        "imageBubbleVersion": "afa2f3ceba80e3c1"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=Iz1LDgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=Iz1LDgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=Iz1LDgAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=67&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=Iz1LDgAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Ego_and_Other_Tails_Deluxe_Editio.html?hl=&id=Iz1LDgAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Ego_and_Other_Tails_Deluxe_Editio-sample-epub.acsm?id=Iz1LDgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Ego_and_Other_Tails_Deluxe_Editio-sample-pdf.acsm?id=Iz1LDgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=Iz1LDgAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "A collection of pulse-pounding stories of the Dark Knight, Catwoman and more of Gotham&#39;s finest. Featuring Darwyn Cooke&#39;s unique visions of Batman and Catwoman, now available as a Deluxe Edition hardcover!"
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "IRr_ygAACAAJ",
+    "etag": "oiI19wy4sPo",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/IRr_ygAACAAJ",
+    "volumeInfo": {
+      "title": "The Dark Knight Rises: Batman versus Catwoman",
+      "authors": ["Lucy Rosen"],
+      "publisher": "HarperFestival",
+      "publishedDate": "2012-06-05",
+      "description": "There's a ferocious feline in town, and she's out to steal from Gotham's wealthy citizens. Unfortunately, Catwoman makes a mistake when she visits venerable citizen Bruce Wayne and takes Bruce's prized family heirloom. She thinks she made a clean escape . . . but she doesn't know who she toyed with!",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_10",
+          "identifier": "0062132210"
+        },
+        {
+          "type": "ISBN_13",
+          "identifier": "9780062132215"
+        }
+      ],
+      "readingModes": {
+        "text": false,
+        "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": ["Juvenile Fiction"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=IRr_ygAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=IRr_ygAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=IRr_ygAACAAJ&dq=batman&hl=&cd=68&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=IRr_ygAACAAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Dark_Knight_Rises_Batman_versus_Catw.html?hl=&id=IRr_ygAACAAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=IRr_ygAACAAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "There&#39;s a ferocious feline in town, and she&#39;s out to steal from Gotham&#39;s wealthy citizens."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "0tcHBAAAQBAJ",
+    "etag": "lA4hqymuLq8",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/0tcHBAAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman (1994- ) #366",
+      "authors": ["Doug Moench"],
+      "publisher": "DC",
+      "description": "As rebels and government forces clash in Guatemala, Batman battles the Joker alongside a brand new ally: Jason Todd who debuts as the new Robin!",
+      "industryIdentifiers": [
+        {
+          "type": "OTHER",
+          "identifier": "PKEY:T0037603665001"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.1.1.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "c1642d59cbd26eac_A",
+        "imageBubbleVersion": "c1642d59cbd26eac_A"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=0tcHBAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=0tcHBAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=0tcHBAAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=69&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=0tcHBAAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_1994_366.html?hl=&id=0tcHBAAAQBAJ",
+      "seriesInfo": {
+        "kind": "books#volume_series_info",
+        "bookDisplayNumber": "366",
+        "volumeSeries": [
+          {
+            "seriesId": "98XXFwAAABAh0M",
+            "seriesBookType": "ISSUE",
+            "orderNumber": 197
+          }
+        ]
+      }
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_1994_366-sample-epub.acsm?id=0tcHBAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_1994_366-sample-pdf.acsm?id=0tcHBAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=0tcHBAAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "As rebels and government forces clash in Guatemala, Batman battles the Joker alongside a brand new ally: Jason Todd who debuts as the new Robin!"
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "uqunDAAAQBAJ",
+    "etag": "FIYjcCF29IU",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/uqunDAAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman: Detective Comics Vol. 8: Blood of Heroes",
+      "authors": ["Francis Manapul", "Peter J. Tomasi", "Brian Buccellato"],
+      "publisher": "DC Comics",
+      "publishedDate": "2016-08-02",
+      "description": "THERE'S A NEW BAT IN TOWN Jim Gordon has spent years patrolling the streets of Gotham City as one of its top cops. Now he's doing it from inside a Batsuit. With Bruce Wayne sidelined-perhaps permanently-the former Commissioner has taken on the mantle of the Bat, with a state-of-the-art suit of robotic armor and the full support of the Gotham City Police Department to back him up. But when you become the Batman, there's a deadly learning curve-and an army of crazed criminals waiting to take you down. Can Gordon keep up? Or will his enemies and allies alike clip the new Batman's wings before he even gets off the ground? Find out in BATMAN: DETECTIVE COMICS VOL. 8-thrillingly written by Francis Manapul, Brian Buccellato, and Peter J. Tomasi, and stunningly illustrated by Fernando Blanco and Marcio Takara, it's a bold new chapter in the saga of Gotham's guardian! Collect's DETECTIVE COMICS SNEAK PEEK and #41-47!",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781401271718"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1401271715"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "pageCount": 192,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.8.6.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "d68670e8997d4a9a",
+        "imageBubbleVersion": "d68670e8997d4a9a"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=uqunDAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=uqunDAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=uqunDAAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=70&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=uqunDAAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Detective_Comics_Vol_8_Blood_of_H.html?hl=&id=uqunDAAAQBAJ",
+      "seriesInfo": {
+        "kind": "books#volume_series_info",
+        "bookDisplayNumber": "8",
+        "volumeSeries": [
+          {
+            "seriesId": "M4jXFwAAABDlnM",
+            "seriesBookType": "COLLECTED_EDITION",
+            "orderNumber": 18,
+            "issue": [
+              {
+                "issueDisplayNumber": "41"
+              },
+              {
+                "issueDisplayNumber": "42"
+              },
+              {
+                "issueDisplayNumber": "43"
+              },
+              {
+                "issueDisplayNumber": "44"
+              },
+              {
+                "issueDisplayNumber": "45"
+              },
+              {
+                "issueDisplayNumber": "46"
+              },
+              {
+                "issueDisplayNumber": "47"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Detective_Comics_Vol_8_Blood_of_H-sample-epub.acsm?id=uqunDAAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Detective_Comics_Vol_8_Blood_of_H-sample-pdf.acsm?id=uqunDAAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=uqunDAAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Find out in BATMAN: DETECTIVE COMICS VOL. 8-thrillingly written by Francis Manapul, Brian Buccellato, and Peter J. Tomasi, and stunningly illustrated by Fernando Blanco and Marcio Takara, it&#39;s a bold new chapter in the saga of Gotham&#39;s ..."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "7miZDwAAQBAJ",
+    "etag": "KukHzt5jCSo",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/7miZDwAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman/Deadman: Death and Glory",
+      "authors": ["James Robinson"],
+      "publisher": "DC Comics",
+      "publishedDate": "2019-05-21",
+      "description": "Unknowingly possessed by an evil spirit, Batman brutally slaughters a restaurant full of customers. Regaining consciousness with no recollection of the events, the Dark Knight Detective must solve the mystery of his own killing spree. Aided by the mystical Deadman, Batman begins to piece together the clues of his possession. But as the involvement of malevolent mages and a supernatural emissary of Satan is discovered, Batman must find a way to combine his human abilities with Deadman's paranormal powers to defeat this unholy evil.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781779501318"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1779501315"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "pageCount": 92,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "08d20e935112c41f",
+        "imageBubbleVersion": "08d20e935112c41f"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=7miZDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=7miZDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=7miZDwAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=71&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=7miZDwAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Deadman_Death_and_Glory.html?hl=&id=7miZDwAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Deadman_Death_and_Glory-sample-epub.acsm?id=7miZDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Deadman_Death_and_Glory-sample-pdf.acsm?id=7miZDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=7miZDwAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Unknowingly possessed by an evil spirit, Batman brutally slaughters a restaurant full of customers."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "7EPhDwAAQBAJ",
+    "etag": "QxZpUr95rrs",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/7EPhDwAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman: The Adventures Continue (2020-) #3",
+      "authors": ["Paul Dini", "Alan Burnett"],
+      "publisher": "DC Comics",
+      "publishedDate": "2020-05-06",
+      "description": "Slade Wilson has come to Gotham and that has the Dark Knight suspicious. Robin, however, thinks the swash-buckling mercenary is just here to help. Is Deathstroke a friend or foe and what are his plans for Batman?",
+      "industryIdentifiers": [
+        {
+          "type": "OTHER",
+          "identifier": "PKEY:T2059700035001"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "pageCount": 10,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.1.1.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "12dc4fde11101309_A",
+        "imageBubbleVersion": "12dc4fde11101309_A"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=7EPhDwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=7EPhDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=7EPhDwAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=72&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=7EPhDwAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_The_Adventures_Continue_2020_3.html?hl=&id=7EPhDwAAQBAJ",
+      "seriesInfo": {
+        "kind": "books#volume_series_info",
+        "bookDisplayNumber": "3",
+        "volumeSeries": [
+          {
+            "seriesId": "IN0qGwAAABALxM",
+            "seriesBookType": "ISSUE",
+            "orderNumber": 3
+          }
+        ]
+      }
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_The_Adventures_Continue_2020_3-sample-epub.acsm?id=7EPhDwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_The_Adventures_Continue_2020_3-sample-pdf.acsm?id=7EPhDwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=7EPhDwAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Slade Wilson has come to Gotham and that has the Dark Knight suspicious. Robin, however, thinks the swash-buckling mercenary is just here to help. Is Deathstroke a friend or foe and what are his plans for Batman?"
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "bMlhAwAAQBAJ",
+    "etag": "lvWjdFqTGOQ",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/bMlhAwAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman: Black & White Vol. 1",
+      "authors": ["Neil Gaiman"],
+      "publisher": "DC",
+      "publishedDate": "2007-09-26",
+      "description": "Presented in stark black-and-white tones that all too easily represent Batman's worldview comes this collection of the Darknight Detective's hardboiled adventures. With stories and art by a stellar line-up of comic industry creators, including Neil Gaiman (THE SANDMAN), Joe Kubert (TOR), Frank Miller (THE DARK KNIGHT RETURNS, RONIN), Jim Lee (WILDCATS, BATMAN) and others, it's not surprising that this collection was awarded the comic industry's prestigious Eisner Award for excellence.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781401252724"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1401252729"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "averageRating": 3.5,
+      "ratingsCount": 7,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.5.6.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "5f0f7efdbe691ac2",
+        "imageBubbleVersion": "5f0f7efdbe691ac2"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=bMlhAwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=bMlhAwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=bMlhAwAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=73&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=bMlhAwAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Black_White_Vol_1.html?hl=&id=bMlhAwAAQBAJ",
+      "seriesInfo": {
+        "kind": "books#volume_series_info",
+        "bookDisplayNumber": "1",
+        "volumeSeries": [
+          {
+            "seriesId": "HdJXGQAAABBLyM",
+            "seriesBookType": "COLLECTED_EDITION",
+            "orderNumber": 1,
+            "issue": [
+              {
+                "issueDisplayNumber": "39"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Black_White_Vol_1-sample-epub.acsm?id=bMlhAwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Black_White_Vol_1-sample-pdf.acsm?id=bMlhAwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=bMlhAwAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Presented in stark black-and-white tones that all too easily represent Batman&#39;s worldview comes this collection of the Darknight Detective&#39;s hardboiled adventures."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "vXePEAAAQBAJ",
+    "etag": "8IZg14ci0pU",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/vXePEAAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman: Under the Red Hood",
+      "authors": ["Judd Winick"],
+      "publisher": "National Geographic Books",
+      "publishedDate": "2011-08-30",
+      "description": "Batman is confronted with a hidden face from the past—it’s the return of the vigilante Red Hood who appears to be Batman’s one-time partner Jason Todd, the same Jason Todd that died many years ago. But the Red Hood’s violent ways pit him against the Dark Knight in his hunt for the very person responsible for his death: The Joker. This volume collects Batman #635-641, #645-50 and Batman Annual #25.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781401231453"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1401231454"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": false
+      },
+      "pageCount": 0,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "averageRating": 4,
+      "ratingsCount": 2,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=vXePEAAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=vXePEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=vXePEAAAQBAJ&dq=batman&hl=&cd=74&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=vXePEAAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Under_the_Red_Hood.html?hl=&id=vXePEAAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=vXePEAAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "But the Red Hood’s violent ways pit him against the Dark Knight in his hunt for the very person responsible for his death: The Joker. This volume collects Batman #635-641, #645-50 and Batman Annual #25."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "nS_7DwAAQBAJ",
+    "etag": "Ef7uqnn0Sb4",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/nS_7DwAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman: Shadow of the Bat (1992-) #65",
+      "authors": ["Alan Grant"],
+      "publisher": "DC Comics",
+      "publishedDate": "1997-06-04",
+      "description": "Illusions' part 1! Something strange is going on in Gotham City, and Batman has no idea what it is. A murder is committed on live television; the president of the banking association kills himself; gunfire erupts at the Penguin's birthday party; and Commissioner Gordon is arrested for embezzlement!",
+      "industryIdentifiers": [
+        {
+          "type": "OTHER",
+          "identifier": "PKEY:T0038000655001"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "pageCount": 22,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "1.1.1.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "ef30ac458e94ddc7_A",
+        "imageBubbleVersion": "ef30ac458e94ddc7_A"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=nS_7DwAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=nS_7DwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=nS_7DwAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=75&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=nS_7DwAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Shadow_of_the_Bat_1992_65.html?hl=&id=nS_7DwAAQBAJ",
+      "seriesInfo": {
+        "kind": "books#volume_series_info",
+        "bookDisplayNumber": "65",
+        "volumeSeries": [
+          {
+            "seriesId": "EcfXFwAAABDH0M",
+            "seriesBookType": "ISSUE",
+            "orderNumber": 38
+          }
+        ]
+      }
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Shadow_of_the_Bat_1992_65-sample-epub.acsm?id=nS_7DwAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Shadow_of_the_Bat_1992_65-sample-pdf.acsm?id=nS_7DwAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=nS_7DwAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Illusions&#39; part 1!"
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "ij-xvNBcwJUC",
+    "etag": "bS3qAZipboY",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/ij-xvNBcwJUC",
+    "volumeInfo": {
+      "title": "The Batman Handbook",
+      "subtitle": "The Ultimate Training Manual",
+      "authors": ["Scott Beatty"],
+      "publisher": "Quirk Books",
+      "publishedDate": "2005",
+      "description": "Based in the world of the Dark Knight but with real-world expert advice, The Batman Handbook teaches all of the skills of the world's most mysterious superhero. Covering such essentials as throwing a batarang, constructing a Kevlar suit and withstanding poisoning, this ultimate guide is produced in partnership with DC Comics and features all original artwork from David Hahn, a DC comics illustrator.Batman comics ranked top in comic book sales for seven out of 12 months last year. The book will be published in time for the June 2005 release of Batman Begins, a movie focusing on how a young Bruce Wayne obtained the skills and abilities necessary to become Batman. With real-world advice about fantastical skills, The Batman Handbook will appeal to all superhero wannabes.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_10",
+          "identifier": "1594740232"
+        },
+        {
+          "type": "ISBN_13",
+          "identifier": "9781594740237"
+        }
+      ],
+      "readingModes": {
+        "text": false,
+        "image": true
+      },
+      "pageCount": 196,
+      "printType": "BOOK",
+      "categories": ["Batman (Comic strip)"],
+      "averageRating": 4.5,
+      "ratingsCount": 12,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "1.3.3.0.preview.1",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=ij-xvNBcwJUC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=ij-xvNBcwJUC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=ij-xvNBcwJUC&printsec=frontcover&dq=batman&hl=&cd=76&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=ij-xvNBcwJUC&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/The_Batman_Handbook.html?hl=&id=ij-xvNBcwJUC"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/The_Batman_Handbook-sample-pdf.acsm?id=ij-xvNBcwJUC&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=ij-xvNBcwJUC&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Based in the world of the Dark Knight but with real-world expert advice, The Batman Handbook teaches all of the skills of the world&#39;s most mysterious superhero."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "N6rhsgEACAAJ",
+    "etag": "pQSJmuo9CpQ",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/N6rhsgEACAAJ",
+    "volumeInfo": {
+      "title": "Batman: Year One Book & DVD Set (Canadian Edition)",
+      "authors": ["Frank Miller"],
+      "publishedDate": "2015-08-11",
+      "description": "When Gotham City is in desperate need of heroes, two men take a stand for justice...but on opposite sides. Bruce Wayne returns home after years abroad to become a crimefighter, just as honest cop Lt. James Gordon moves to Gotham and finds corruption at every level. When Bruce becomes the masked vigilante Batman, the city explodes as his new nemesis Catwoman, the mob and Gordon all close in! Don't miss this thrilling DC Universe Animated Original Movie, BATMAN: YEAR ONE, based on the groundbreaking story by Frank Miller and featuring two-time Emmy® Award winner Bryan Cranston, Ben McKenzie, Katee Sackhoff, Eliza Dushku and Alex Rocco in its stellar voice cast. Experience a bold and dynamic vision of the Dark Knight's first year in action and the start of his enduring friendship with Jim Gordon. Also included here is the genre-defining BATMAN: YEAR ONE graphic novel, written by Frank Miller, the creator of 300 & Sin City. This epic adventure brings a rookie Batman back to city he grew up in, where it'll take a tenuous partnership with GCPD Lt. James Gordon to reclaim Gotham City from the corrupt. This set also includes digital downloads for both the graphic novel and the movie!",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_10",
+          "identifier": "1401260500"
+        },
+        {
+          "type": "ISBN_13",
+          "identifier": "9781401260507"
+        }
+      ],
+      "readingModes": {
+        "text": false,
+        "image": false
+      },
+      "pageCount": 240,
+      "printType": "BOOK",
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=N6rhsgEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=N6rhsgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=N6rhsgEACAAJ&dq=batman&hl=&cd=77&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=N6rhsgEACAAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Year_One_Book_DVD_Set_Canadian_Ed.html?hl=&id=N6rhsgEACAAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=N6rhsgEACAAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "Also included here is the genre-defining BATMAN: YEAR ONE graphic novel, written by Frank Miller, the creator of 300 &amp; Sin City."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "yo1EMwEACAAJ",
+    "etag": "GTTrkdzuEP4",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/yo1EMwEACAAJ",
+    "volumeInfo": {
+      "title": "Batman",
+      "authors": [
+        "Steve Englehart",
+        "Marshall Rogers",
+        "Len Wein",
+        "Dennis O'Neil"
+      ],
+      "publishedDate": "2018",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_10",
+          "identifier": "8468476072"
+        },
+        {
+          "type": "ISBN_13",
+          "identifier": "9788468476070"
+        }
+      ],
+      "readingModes": {
+        "text": false,
+        "image": false
+      },
+      "pageCount": 333,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "panelizationSummary": {
+        "containsEpubBubbles": false,
+        "containsImageBubbles": false
+      },
+      "comicsContent": true,
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=yo1EMwEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=yo1EMwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "it",
+      "previewLink": "http://books.google.com/books?id=yo1EMwEACAAJ&dq=batman&hl=&cd=78&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=yo1EMwEACAAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman.html?hl=&id=yo1EMwEACAAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=yo1EMwEACAAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "e5OlQgAACAAJ",
+    "etag": "Iqi7Wo2SHZw",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/e5OlQgAACAAJ",
+    "volumeInfo": {
+      "title": "Batman",
+      "subtitle": "The Ultimate Evil",
+      "authors": ["Andrew H. Vachss"],
+      "publisher": "Grand Central Pub",
+      "publishedDate": "1995",
+      "description": "When millionaire playboy Bruce Wayne experiences a revelation about his childhood and transformation into Batman, he follows a trail of perversion to Southeast Asia to destroy the Ultimate Evil . . . or die. By the author of Down in the Zero.",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_10",
+          "identifier": "044651912X"
+        },
+        {
+          "type": "ISBN_13",
+          "identifier": "9780446519120"
+        }
+      ],
+      "readingModes": {
+        "text": false,
+        "image": false
+      },
+      "pageCount": 196,
+      "printType": "BOOK",
+      "categories": ["Fiction"],
+      "averageRating": 3,
+      "ratingsCount": 5,
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": false,
+      "contentVersion": "preview-1.0.0",
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=e5OlQgAACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=e5OlQgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=e5OlQgAACAAJ&dq=batman&hl=&cd=79&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=e5OlQgAACAAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman.html?hl=&id=e5OlQgAACAAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "NO_PAGES",
+      "embeddable": false,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": false
+      },
+      "pdf": {
+        "isAvailable": false
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=e5OlQgAACAAJ&hl=&source=gbs_api",
+      "accessViewStatus": "NONE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "When millionaire playboy Bruce Wayne experiences a revelation about his childhood and transformation into Batman, he follows a trail of perversion to Southeast Asia to destroy the Ultimate Evil . . . or die."
+    }
+  },
+  {
+    "kind": "books#volume",
+    "id": "giU-CQAAQBAJ",
+    "etag": "Sp305wx0cl8",
+    "selfLink": "https://www.googleapis.com/books/v1/volumes/giU-CQAAQBAJ",
+    "volumeInfo": {
+      "title": "Batman Adventures Vol. 2",
+      "authors": ["Kelley Puckett"],
+      "publisher": "DC",
+      "publishedDate": "2015-06-02",
+      "description": "The multiple-Emmy-award-winning classic BATMAN: THE ANIMATED SERIES influenced a generation of Batman stories. Now, experience the comics featuring your favorite characters from the show! Witness the first time Barbara Gordon suits up as Batgirl! Cower at the Joker's calamitous comic book caper! Thrill as Batman attempts to save the world itself from Ra's al Ghul...and to save his heart from al Ghul's daughter, Talia. Find out what happens when Robin has to defend Gotham on his own from the Ventriloquist's crime wave! BATMAN ADVENTURES VOL. 2 collects issues #11-20 and includes classic stories from writer Kelley Puckett (BATMAN: NO MAN'S LAND, BATGIRL) and artist Mike Parobeck (SUPERMAN ADVENTURES) that will take you back to the greatest animated series of all time!",
+      "industryIdentifiers": [
+        {
+          "type": "ISBN_13",
+          "identifier": "9781401254636"
+        },
+        {
+          "type": "ISBN_10",
+          "identifier": "1401254632"
+        }
+      ],
+      "readingModes": {
+        "text": true,
+        "image": true
+      },
+      "pageCount": 244,
+      "printType": "BOOK",
+      "categories": ["Comics & Graphic Novels"],
+      "maturityRating": "NOT_MATURE",
+      "allowAnonLogging": true,
+      "contentVersion": "1.1.1.0.preview.3",
+      "panelizationSummary": {
+        "containsEpubBubbles": true,
+        "containsImageBubbles": true,
+        "epubBubbleVersion": "67baf8a4cbad195b",
+        "imageBubbleVersion": "67baf8a4cbad195b"
+      },
+      "imageLinks": {
+        "smallThumbnail": "http://books.google.com/books/content?id=giU-CQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+        "thumbnail": "http://books.google.com/books/content?id=giU-CQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+      },
+      "language": "en",
+      "previewLink": "http://books.google.com/books?id=giU-CQAAQBAJ&printsec=frontcover&dq=batman&hl=&cd=80&source=gbs_api",
+      "infoLink": "http://books.google.com/books?id=giU-CQAAQBAJ&dq=batman&hl=&source=gbs_api",
+      "canonicalVolumeLink": "https://books.google.com/books/about/Batman_Adventures_Vol_2.html?hl=&id=giU-CQAAQBAJ"
+    },
+    "saleInfo": {
+      "country": "MR",
+      "saleability": "NOT_FOR_SALE",
+      "isEbook": false
+    },
+    "accessInfo": {
+      "country": "MR",
+      "viewability": "PARTIAL",
+      "embeddable": true,
+      "publicDomain": false,
+      "textToSpeechPermission": "ALLOWED",
+      "epub": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Adventures_Vol_2-sample-epub.acsm?id=giU-CQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "pdf": {
+        "isAvailable": true,
+        "acsTokenLink": "http://books.google.com/books/download/Batman_Adventures_Vol_2-sample-pdf.acsm?id=giU-CQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+      },
+      "webReaderLink": "http://play.google.com/books/reader?id=giU-CQAAQBAJ&hl=&source=gbs_api",
+      "accessViewStatus": "SAMPLE",
+      "quoteSharingAllowed": false
+    },
+    "searchInfo": {
+      "textSnippet": "BATMAN ADVENTURES VOL. 2 collects issues #11-20 and includes classic stories from writer Kelley Puckett (BATMAN: NO MAN&#39;S LAND, BATGIRL) and artist Mike Parobeck (SUPERMAN ADVENTURES) that will take you back to the greatest animated series ..."
+    }
+  }
+]
