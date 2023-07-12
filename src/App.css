@@ -11,7 +11,6 @@
 .App-body {
   display: flex;
   flex-direction: column;
-  align-items: center;
   row-gap: 5rem;
 }
 .SearchSection {
@@ -41,7 +40,7 @@
 }
 .Cards-Container {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 0.5fr));
   gap: 5rem;
   margin-top: 8rem;
 }
@@ -68,8 +67,8 @@
 
   justify-content: space-between;
 }
-.card-img-top {
-  width: 25rem;
+.card-img {
+  width: 15rem;
   height: 20rem;
 }
 .SideBar {
@@ -87,7 +86,8 @@
 }
 .mainBody {
   display: grid;
-  grid-template-columns: 98% 2%;
+  grid-template-columns: 85% 15%;
+  padding-left: 3rem;
 }
 
 .favoriteBooksIcon {
@@ -110,7 +110,7 @@
 }
 .CardClicked {
   background-color: whitesmoke;
-  width: 35%;
+  width: 25%;
   height: 75%;
   top: 15%;
   left: 35%;
@@ -125,7 +125,7 @@
 }
 .card-description {
   overflow-x: scroll;
-  height: 6rem;
+  height: 25%;
   width: 25rem;
   color: rgb(0, 0, 0);
   font-weight: bold;
