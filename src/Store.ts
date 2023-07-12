@@ -5,6 +5,7 @@ interface Book {
   year: string;
   id: string;
   Src: string;
+  description: string;
 }
 interface BookState {
   bookData: Book[];
@@ -12,8 +13,7 @@ interface BookState {
   page: number;
   search: any;
   favoriteBook: Book[];
-  clickedBookid: string[];
-  setClickedBookid: (ClickedBookid: string[]) => void;
+
   setBookData: (bookData: Book[]) => void;
   setfavoriteBook: (favoriteBook: Book[]) => void;
   setCate: (Cata: string) => void;
@@ -27,8 +27,6 @@ const useStore = create<BookState>()((set) => ({
   page: 40,
   search: "superman",
   favoriteBook: [],
-  clickedBookid: [],
-  setClickedBookid: (clickedBookid) => set({ clickedBookid: clickedBookid }),
   setBookData: (bookData) => set({ bookData: bookData }),
   setfavoriteBook: (favoriteBook) => set({ favoriteBook: favoriteBook }),
   setCate: (cate) => set({ cate: cate }),

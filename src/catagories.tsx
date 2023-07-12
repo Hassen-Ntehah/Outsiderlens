@@ -27,7 +27,7 @@ const ShowCatagories = () => {
     <div className="Categories-Container">
       {categories.map((categorie) => (
         <button
-          className="btn btn-outline-info btn-sm"
+          className="btn btn-outline-dark btn-sm"
           key={categorie}
           onClick={() => setCate(categorie)}
         >

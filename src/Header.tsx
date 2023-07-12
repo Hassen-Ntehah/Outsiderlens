@@ -1,8 +1,7 @@
 import { useState } from "react";
 import useStore from "./Store";
-import "bootstrap/dist/css/bootstrap.css";
 
-const Header = () => {
+const SearchSection = () => {
   const { setSearch, setCate, setPage } = useStore();
   const [value, setValue] = useState("");
 
@@ -13,7 +12,7 @@ const Header = () => {
   };
 
   return (
-    <div className="Header">
+    <div className="SearchSection">
       <div className="Seach-">
         <img
           src="https://img.icons8.com/?size=512&id=aROEUCBo74Il&format=png"
@@ -28,9 +27,8 @@ const Header = () => {
           className="Search-Box"
         />
       </div>
-      <div></div>
     </div>
   );
 };
 
-export default Header;
+export default SearchSection;

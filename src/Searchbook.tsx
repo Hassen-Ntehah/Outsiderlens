@@ -7,6 +7,7 @@ interface Book {
   year: string;
   id: string;
   Src: string;
+  description: string;
 }
 
 interface MyDataProps {
@@ -38,6 +39,7 @@ const GetData = () => {
             Src:
               item.volumeInfo.imageLinks &&
               item.volumeInfo.imageLinks.thumbnail,
+            description: item.volumeInfo.description,
           }));
           setBookData(books);
         }
